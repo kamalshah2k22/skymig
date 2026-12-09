@@ -1,0 +1,50 @@
+/** Offices index and office detail copy. {tokens} are filled from data. */
+export const officesCopy = {
+  index: {
+    meta: {
+      title: "Offices",
+      description:
+        "SKYMIG offices by country, with addresses, phone numbers, email and opening hours. Every office can take your enquiry.",
+    },
+    hero: {
+      eyebrow: "Offices",
+      title: "Find the office *nearest* you.",
+      body: "{offices} offices in {countries} countries. Visit in person, or speak to any office by phone or video.",
+    },
+    filterLabel: "Filter offices by country",
+    allLabel: "All offices",
+    viewLabel: "View",
+    viewCards: "Cards",
+    viewList: "List",
+    resultCount: "{count} offices",
+    resultCountSingular: "1 office",
+    table: { city: "City", country: "Country", role: "Role", phone: "Phone", email: "Email" },
+    faqEyebrow: "Questions",
+    faqTitle: "About our *offices*.",
+    cta: {
+      eyebrow: "Any office, one standard",
+      title: "Not near an office? We can *still* help.",
+      body: "Most consultations take place by phone or video. Send an enquiry and the right adviser will contact you.",
+    },
+  },
+  detail: {
+    eyebrowSuffix: "office",
+    contactTitle: "Contact details",
+    address: "Address",
+    phone: "Phone",
+    email: "Email",
+    whatsapp: "WhatsApp",
+    hours: "Opening hours",
+    mapTitle: "Location",
+    mapLink: "Open in maps",
+    servicesEyebrow: "Services at this office",
+    servicesTitle: "What we advise on *here*.",
+    teamTitle: "Your contact",
+    teamBody: "Ask for this person when you call, or mention them in your enquiry.",
+    formEyebrow: "Enquiry",
+    formTitle: "Write to the {city} *office*.",
+    formBody: "Your enquiry goes to our team with {city} selected as your preferred office.",
+    relatedEyebrow: "Other offices",
+    relatedTitle: "Elsewhere in the *group*.",
+  },
+};
